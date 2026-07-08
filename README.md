@@ -2,6 +2,8 @@
 
 **Tagline:** _Everything you need to land your dream job — powered by AI._
 
+**Website:** [http://localhost:5173](http://localhost:5173)
+
 CareerPilot AI is a production-ready v1 AI career operating system with authentication, analytics dashboard, resume/ATS intelligence, interview prep, job tracking, and roadmap generation.
 
 ## Features (v1)
@@ -144,4 +146,3 @@ All endpoints use this contract:
 - DOCX export support
 - Voice mock interviews
 - GitHub/LinkedIn profile enrichment
-
